@@ -1,0 +1,5 @@
+{
+  "name": "sổ ghi điểm trung học",
+  "description": "A dashboard visualizing student assessment criteria based on Circular 22 regulations, featuring conduct, academic performance, and summer review filters.",
+  "requestFramePermissions": []
+}
